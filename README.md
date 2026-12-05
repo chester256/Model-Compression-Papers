@@ -69,6 +69,7 @@ Papers for neural network compression and acceleration. Partly based on [link](h
 
 ### Knowledge Distillation
 
+- [Knowledge Cascade: Reverse Knowledge Distillation on Nonparametric Multivariate Functional Estimation](https://jmlr.org/papers/v27/23-0359.html) [JMLR '26]
 - [Dark knowledge](http://www.ttic.edu/dl/dark14.pdf)
 - [FitNets: Hints for Thin Deep Nets](https://arxiv.org/pdf/1412.6550.pdf) [ICLR '15]
 - [Net2net: Accelerating learning via knowledge transfer](https://arxiv.org/pdf/1511.05641.pdf) [ICLR '16]
